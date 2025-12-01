@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>🙂</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <section class="legend">
+        <div class="row">1️⃣ 2️⃣ 3️⃣ ➜ 🎲</div>
+        <div class="row">👆 ➕ 😀 😎 🍕 …</div>
+        <div class="row">◀️ ▶️ ⬅️ 🔄 🎲 🔗</div>
+      </section>
+      <section class="board">
+        <div class="controls">
+          <button class="tab active" data-slot="i1" aria-label="i1">1️⃣</button>
+          <button class="tab" data-slot="i2" aria-label="i2">2️⃣</button>
+          <button class="tab" data-slot="i3" aria-label="i3">3️⃣</button>
+          <div class="spacer"></div>
+          <button class="action" id="reroll" aria-label="reroll">🎲</button>
+          <button class="action" id="back" aria-label="back">⬅️</button>
+          <button class="action" id="clear" aria-label="clear">🔄</button>
+        </div>
+
+        <div class="slots">
+          <div class="slot small" data-slot="i1">▫️</div>
+          <div class="slot small" data-slot="i2">▫️</div>
+          <div class="slot small" data-slot="i3">▫️</div>
+          <div class="equals">➜</div>
+          <div class="slot" data-slot="result">🎲</div>
+        </div>
+      </section>
+      <section class="picker-controls">
+        <button class="action" id="prev" aria-label="prev">◀️</button>
+        <div class="spacer"></div>
+        <button class="action" id="next" aria-label="next">▶️</button>
+      </section>
+      <section class="picker" id="picker"></section>
+    </main>
+
+    <script src="./app.js" type="module"></script>
+  </body>
+</html>

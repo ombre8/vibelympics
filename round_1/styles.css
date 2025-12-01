@@ -1,0 +1,44 @@
+:root {
+  --bg: #0f1115;
+  --card: #171923;
+  --muted: #2a2e3f;
+  --fg: #f5f7fb;
+  --accent: #8ab4f8;
+}
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--fg);
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", "Noto Emoji", "Apple Color Emoji";
+}
+.wrap {
+  max-width: 920px; margin: 0 auto; padding: 16px; display: grid; gap: 16px;
+}
+.board {
+  background: var(--card); border: 1px solid var(--muted); border-radius: 14px; padding: 12px; display: grid; gap: 12px;
+}
+.controls { display: flex; gap: 8px; align-items: center; }
+.controls .spacer { flex: 1; }
+button {
+  background: transparent; border: 1px solid var(--muted); color: var(--fg);
+  border-radius: 10px; padding: 8px 10px; font-size: 20px; cursor: pointer;
+}
+button.active { border-color: var(--accent); box-shadow: 0 0 0 2px color-mix(in oklab, var(--accent), transparent 75%); }
+button.action { font-size: 18px; }
+.slots {
+  display: grid; grid-template-columns: 1fr auto repeat(4, 1fr); gap: 8px; align-items: center;
+}
+.slot {
+  display: grid; place-items: center; background: #121420; border: 1px solid var(--muted);
+  border-radius: 12px; min-height: 84px; font-size: 48px;
+}
+.slot.small { font-size: 32px; min-height: 64px; }
+.equals { opacity: 0.7; font-size: 20px; }
+.picker {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(48px, 1fr)); gap: 8px;
+}
+.emoji {
+  display: grid; place-items: center; background: var(--card); border: 1px solid var(--muted);
+  border-radius: 12px; height: 48px; font-size: 24px; cursor: pointer; transition: transform .06s ease;
+}
+.emoji:active { transform: scale(0.96); }
